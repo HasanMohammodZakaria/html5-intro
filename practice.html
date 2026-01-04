@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <style>
+        section img{
+            display: block;
+            margin-top: 20px;
+        }
+        form label {
+            display: block;
+            margin-top: 20px;
+        }
+        button {
+            display: block;
+            margin-top: 30px;
+        }
+        .input {
+            display: block;
+            margin-top: 20px;
+        }
+        /* table {
+            border-collapse: collapse;
+        } */
+        table,th,td {
+            border: 1px solid blue;
+            /* padding: 10px 20px; */
+        }
+        /* body {
+            max-width: 1170px;
+            margin: 0 auto;
+        } */
+        .card-section {
+            max-width: 1170px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        .card-container {
+            display: flex;
+            gap: 50px;
+        }
+        .card {
+            width: 300px;
+            border: 2px solid saddlebrown;
+            border-radius: 30px;
+            padding: 15px;
+            text-align: center;
+
+        }
+        .card:hover {
+            background-color: bisque;
+            box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.445);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 50%;
+            background-color: black;
+        }
+        .card h3 {
+            font-size: 24px;
+        }
+        .card h4 {
+            font-size: 18px;
+        }
+        .card p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <!-- practice task 1 -->
+    <hr>
+    <main>
+        <section>
+            <label for="image">Search your Image here</label>
+            <input type="search" name="" id="image">
+            <input type="submit" value="search">
+            <img src="media/kung fu panda.jpg" alt="">
+            <a href="">For more click here</a>
+        </section>
+        <hr>
+        <section>
+            <h3>Feedback Form:</h3>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name">
+
+                <label for="date">Date:</label>
+                <input type="date" name="" id="date">
+
+                <label for="textarea">Comment:</label>
+                <textarea name="" id="textarea" cols="50" rows="5"></textarea>
+                <!-- <input type="submit" value="Submit"> -->
+                 <button type="submit">Submit</button>
+            </form>
+        </section>
+        <hr>
+         <!-- practice task 2 -->
+
+            <form>
+                <h2>Story Telling Contest</h2>
+
+                <label for="srorytelling"> Write Your Story</label>
+                <textarea name="" id="srorytelling" cols="50" rows="10"></textarea>
+
+                <label for="rate">Story Rate:</label> 
+                <select name="" id="rate">
+                    <option value="good">Good</option>
+                    <option value="better">Better</option>
+                    <option value="excellent">Excellent</option>
+                </select>
+                <input class="input" type="submit" value="Submit">
+            </form>
+        <hr>  
+        
+            <!-- practice task 3 -->
+
+            <h2>Table tennis tournament</h2>
+            <table>
+                <caption>Tournament Schedule and Results</caption>
+                <thead>
+                    <tr>
+                        <th>Round 1</th>
+                        <th >Player A</th>
+                        <th>Player B</th>
+                    </tr>
+                    
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Match 1</td>
+                        <td>John</td>
+                        <td>Alice</td>
+                    </tr>
+                    <tr>
+                        <td>Match 2</td>
+                        <td>Mark</td>
+                        <td>Sarah</td>
+                    </tr>
+                </tbody>
+
+                 <thead>
+                    <tr>
+                        <th>Round 2</th>
+                        <th >Player C</th>
+                        <th>Player D</th>
+                    </tr>
+                    
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Match 3</td>
+                        <td>TBD</td>
+                        <td>TBD</td>
+                    </tr>
+                    <tr>
+                        <td>Match 4</td>
+                        <td>TBD</td>
+                        <td>TBD</td>
+                    </tr>
+                </tbody>
+
+                <thead>
+                    <tr>
+                        <th>Final</th>
+                        <th >Winner of Mateh 3</th>
+                        <th>Winner of Match</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Champion</td>
+                        <td>TBD</td>
+                        <td>TBD</td>
+                    </tr>
+                    
+                </tbody>
+
+            </table>
+        <hr>
+            <!-- practice task 4 -->
+
+            <section class="card-section">
+                <h2>Meet our Team</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="media/img-1 .png" alt="">
+                        <h3>Alex Johnson</h3>
+                        <h4>Frontend Developer</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi nostrum dicta minus.</p>
+                    </div>
+                    <div class="card">
+                        <img src="media/img-2 .png" alt="">
+                        <h3>Alex Johnson</h3>
+                        <h4>Frontend Developer</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi nostrum dicta minus.</p>
+                    </div>
+                    <div class="card">
+                        <img src="media/img-3 .png" alt="">
+                        <h3>Alex Johnson</h3>
+                        <h4>Frontend Developer</h4>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi nostrum dicta minus.</p>
+                    </div>
+                </div>
+            </section>
+
+    </main>
+</body>
+</html>
